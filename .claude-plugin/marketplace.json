@@ -1,0 +1,14 @@
+{
+  "name": "ai-catalog",
+  "description": "Wix's AI Asset Catalog skill for Claude Code.",
+  "owner": {
+    "name": "Gil Elnekave"
+  },
+  "plugins": [
+    {
+      "name": "ai-catalog",
+      "source": "./",
+      "description": "Find, add and update AI assets in Wix's AI Asset Catalog by talking to Claude."
+    }
+  ]
+}
