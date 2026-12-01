@@ -11,7 +11,7 @@ The content company's shared list of AI assets and research: Claude Projects, pr
 
 | What | Value |
 |---|---|
-| Version | 2.2 |
+| Version | 2.3 |
 | Sheet | AI Asset Catalog, ID `1erCb8BiHLlK0OngQqauRW3LwdZvppvokmbw16O_pD_0` |
 | Tabs | `Catalog` (entries), `Tags` (tag list), `Searches` (search log), `About` (latest version) |
 | Skill inbox folder (Drive) | ID `1F5foEHNGi-IPfR--ght6fTSGoKpaW38_` |
@@ -105,7 +105,7 @@ Columns, types and tabs: `references/schema.md`. How to read a link: `references
 | Pending, none | Nothing waiting for a look ✓ |
 | New tags | New tags waiting: <tag (count)>, … |
 | New tags, none | No new tags waiting. |
-| New version | New version of me is out (<version>) → <download> |
+| New version | New version of me is out (<version>). Update: `claude plugin marketplace update ai-catalog`, then `claude plugin update ai-catalog@ai-catalog`, then `/reload-plugins` |
 
 **Filling the parts:**
 - `<project> · ` only when `project` is filled; otherwise just **<name>**.
@@ -146,7 +146,7 @@ Reply with the Welcome copy and nothing else, except a status extra. If their fi
 
 Two one-line extras. Each shows at most once per chat; a reply gets at most one ("New version" first). Add it as the reply's last line in Welcome, Find, Prior work, Add (after "Add, done" and its question) and My shelf. Never in Quiet find, Finish nudge or an error.
 
-- **New version:** `About` row 2 `latest_version` is higher than this skill's Version (Config). Use "New version" with that version and `download`.
+- **New version:** `About` row 2 `latest_version` is higher than this skill's Version (Config). Use "New version" with that version.
 - **Live:** you know the user's email and one of their entries has `approved` within the last 7 days, today included. Use "Shelf, live" with the newest one. (My shelf shows its own live lines and skips this one.)
 
 ## Quiet find

@@ -50,4 +50,4 @@ One tag per row, lowercase. The skill never changes it. Gil and Inbar add, merge
 
 # About tab
 
-Row 1: `latest_version`, `download`. Row 2: the newest released version (e.g. `2.1`) and the Drive folder link to download it. Gil updates it on each release; the skill only reads it.
+Row 1: `latest_version`. Row 2: the newest released version (e.g. `2.3`). Gil updates it on each release; the skill only reads it. Ignore any other column (the old `download` column is no longer used).

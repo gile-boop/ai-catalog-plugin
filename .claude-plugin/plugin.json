@@ -1,6 +1,6 @@
 {
   "name": "ai-catalog",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Wix's AI Asset Catalog: ask whether a skill, prompt, tool, Claude Project or research already exists, add what you built, and keep your entries current. Reads and writes one Google Sheet through the Google Sheets connector.",
   "author": {
     "name": "Gil Elnekave"
