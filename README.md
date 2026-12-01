@@ -14,17 +14,25 @@ In Claude Code:
 Then:
 
 1. Sign in to Claude Code with your Wix Claude account, and make sure the **Google Sheets** connector is on for that account (it's how the skill reaches the catalog).
-2. Restart Claude Code and say "hi AI Catalog".
+2. **Turn on auto-update** (it's off by default for marketplaces outside Anthropic's): run `/plugin` → **Marketplaces** → `ai-catalog` → **Enable auto-update**.
+3. Restart Claude Code and say "hi AI Catalog".
 
 This works in any Claude workspace: the plugin lives on your machine, not in a workspace.
 
-## Update
+## Updates
+
+- **With auto-update on:** Claude Code checks once per session, a few minutes after your first message, and installs new versions in the background. They apply after `/reload-plugins` or on your next launch.
+- **By hand:** run both commands, then `/reload-plugins`:
 
 ```
-/plugin marketplace update ai-catalog
+claude plugin marketplace update ai-catalog
 ```
 
-The skill tells you when a new version is out.
+```
+claude plugin update ai-catalog@ai-catalog
+```
+
+The skill also tells you when a new version is out.
 
 ## Who to ask
 
