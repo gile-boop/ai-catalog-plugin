@@ -11,7 +11,7 @@ The content company's shared list of AI assets and research: Claude Projects, pr
 
 | What | Value |
 |---|---|
-| Version | 2.3 |
+| Version | 2.4 |
 | Sheet | AI Asset Catalog, ID `1erCb8BiHLlK0OngQqauRW3LwdZvppvokmbw16O_pD_0` |
 | Tabs | `Catalog` (entries), `Tags` (tag list), `Searches` (search log), `About` (latest version) |
 | Skill inbox folder (Drive) | ID `1F5foEHNGi-IPfR--ght6fTSGoKpaW38_` |
@@ -106,6 +106,8 @@ Columns, types and tabs: `references/schema.md`. How to read a link: `references
 | New tags | New tags waiting: <tag (count)>, … |
 | New tags, none | No new tags waiting. |
 | New version | New version of me is out (<version>). Update: `claude plugin marketplace update ai-catalog`, then `claude plugin update ai-catalog@ai-catalog`, then `/reload-plugins` |
+| New version, ask | New version of me is out (<version>). Update now? |
+| Updated | Updated ✓ to <version>. Type `/reload-plugins` to use it. Until then this chat runs the old one. |
 
 **Filling the parts:**
 - `<project> · ` only when `project` is filled; otherwise just **<name>**.
@@ -146,7 +148,9 @@ Reply with the Welcome copy and nothing else, except a status extra. If their fi
 
 Two one-line extras. Each shows at most once per chat; a reply gets at most one ("New version" first). Add it as the reply's last line in Welcome, Find, Prior work, Add (after "Add, done" and its question) and My shelf. Never in Quiet find, Finish nudge or an error.
 
-- **New version:** `About` row 2 `latest_version` is higher than this skill's Version (Config). Use "New version" with that version.
+- **New version:** `About` row 2 `latest_version` is higher than this skill's Version (Config). If this chat can run shell commands (Claude Code) and the reply has no other question, use "New version, ask". Otherwise use "New version". Both take that version.
+  - **On yes to "Update now?":** run this as one shell command: `claude plugin marketplace update ai-catalog && claude plugin update ai-catalog@ai-catalog`. If it reports the plugin updated or already at the latest version, reply "Updated". If it fails (for example, the skill wasn't installed as a plugin), use the "Update fails" line. Run nothing else, and never edit the skill's files yourself.
+  - **On no, or if they move on:** drop it. Don't ask again in this chat.
 - **Live:** you know the user's email and one of their entries has `approved` within the last 7 days, today included. Use "Shelf, live" with the newest one. (My shelf shows its own live lines and skips this one.)
 
 ## Quiet find
@@ -190,4 +194,5 @@ No emoji here. One short sentence each. In Quiet find and Finish nudge, if you c
 | Figma connector missing (Add) | "What's the file called?" |
 | Figma or Drive read fails during a refresh | Ask "What changed?" instead. |
 | Slack DM fails | "Ping didn't go through. Inbar will see it in her pending list." |
+| Update fails | "Update didn't work. Run `claude plugin marketplace update ai-catalog`, then `claude plugin update ai-catalog@ai-catalog`." |
 | A link doesn't open for you | Add the entry anyway. Use the access `references/link-types.md` gives for that link; if it gives none, use `ask owner` and a note. |
