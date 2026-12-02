@@ -2,12 +2,12 @@
 
 ## Find
 
-1. Read `Catalog`. Keep entries with `status` = `in use`.
+1. Read `Catalog`. Keep entries with `status` = `in use` or `pending` (older entries; read them as `in use`).
 2. Set aside entries whose `last_checked` is more than 180 days before today.
 3. Match the request against `project`, `name`, `summary`, `use_when`, `details` and `tags`, plus any "suggested tag: …" in `notes` (older entries), by meaning, not exact words. An entry matches only if it does the job they asked for. Same topic or a related job (a script-to-storyboard prompt for a brief-to-shot-list request) is not a match; that's what Prior work is for.
 4. Reply with "Find, header", then up to **3** matches, best first, each as "Find, one result".
    - `access` = `needs GitHub seat`: put it last.
-   - `project` filled: right after that match, one "Find, also in project" line for each of the project's other `in use` parts that isn't already shown. These lines don't count toward the 3 or toward `results_count`.
+   - `project` filled: right after that match, one "Find, also in project" line for each of the project's other `in use` or `pending` parts that isn't already shown. These lines don't count toward the 3 or toward `results_count`.
    - More than 3 matches: end with "Find, more". If they say yes, show the next 3 the same way.
    - Don't show AC ids in results.
 5. If you set aside matching entries in step 2, add the "Find, old entries" line. If "Find, more" also applies, merge them into one line: "<n> more, plus <m> older ones nobody's checked in 6 months. Want them?"

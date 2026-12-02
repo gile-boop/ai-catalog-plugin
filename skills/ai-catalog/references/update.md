@@ -15,7 +15,7 @@
    Redraft only `name`, `summary`, `details` and `tags` (new tags as in `references/add.md` step 6, Tags). Show only the fields that changed with "Refresh, diff"; on yes, write them and set `last_checked` to today. Nothing changed: set `last_checked` to today and reply "Refresh, nothing".
 5. **Specific change:** change only what they mention, and set `last_checked` to today as text `yyyy-mm-dd`. "Still current" changes only `last_checked`.
 6. **Retire** = set `status` to `retired`. "Retire project X": list its parts and ask which ones; check each part as in step 2, skip any part that isn't theirs and say so in one line.
-7. **Updated skill files:** check them as in `references/add.md` step 9.1 and show what you'll do. Only after their yes: upload the new zip and `SKILL.md` to the skill's folder in the inbox (create it if missing; move an older zip there into `old/` with the date in its name), and add "update waiting for review: <inbox folder link>" to `notes`. Leave `status` and `link` as they are.
-8. **Never change** `owner`, `approved`, `id` or `added`, and never set `status` to `in use`. Inbar transfers owners in the Sheet herself.
+7. **Updated skill files:** check them as in `references/add.md` step 9.1 and show what you'll do. Only after their yes: upload the new zip and `SKILL.md` to the skill's folder in the inbox (create it if missing; move an older zip there into `old/` with the date in its name), and set `last_checked` to today. Leave `status` and `link` as they are: the link already points at that folder, so the new version is live right away.
+8. **Never change** `owner`, `approved`, `id` or `added`. Inbar transfers owners in the Sheet herself.
 9. **Right before writing**, find the entry again by its `id` (rows move when someone sorts the Sheet). Write only the cells you change, on that row. If its content changed since you showed it, show the new version and ask again.
-10. **Reply** with "Update, done"; "Update, skill queued" when step 7 queued new skill files; "Retire, done" for a retire.
+10. **Reply** with "Update, done"; "Update, skill files" when step 7 uploaded new skill files; "Retire, done" for a retire.

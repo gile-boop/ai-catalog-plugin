@@ -15,11 +15,11 @@
 | `link` | The "try it" or "read it" link: opens, runs or shows the asset | — |
 | `source` | Where the code lives, if different from `link` (usually GitHub) | Empty otherwise |
 | `access` | `everyone at Wix`, `Wix Enterprise only`, `WixHarmony only`, `needs GitHub seat` or `ask owner` | Exact value. Read an old `Enterprise workspace only` as `Wix Enterprise only` |
-| `status` | `pending`, `in use` or `retired` | New entries are always `pending`. Only the librarian sets `in use` |
-| `approved` | Date the librarian put it on the shelf | Text `yyyy-mm-dd`. Set by the librarian only; the skill never fills it |
+| `status` | `in use` or `retired` | New entries are `in use` right away (no review). Older entries may say `pending`: read them as `in use` |
+| `approved` | Date it went on the shelf | Text `yyyy-mm-dd`. Add sets it to today. Never changed after that. Empty on older entries |
 | `added` | Date created | Text `yyyy-mm-dd`, e.g. `2026-11-19`. Never a date number |
 | `last_checked` | Date someone last confirmed it's current | Text `yyyy-mm-dd`. Never a date number |
-| `notes` | Anything else: "start: …", "added by …", "new tag: …", "Inbar may ask you to sharpen this", "update waiting for review: …". Several joined with "; " | Older entries may hold "suggested tag: …": read those as tags when matching |
+| `notes` | Anything else: "start: …", "added by …", "new tag: …", "thin entry: …". Several joined with "; " | Older entries may hold "suggested tag: …": read those as tags when matching, and "Inbar may ask you to sharpen this" or "update waiting for review: …": ignore those |
 
 **Projects:** one entry per link someone opens. Entries that belong together share the same `project`. Each part keeps its own `type`, `link`, `summary` and `access`. A repo behind a "try it" link still goes in `source`, not in its own entry. If `Catalog` has no `project` column, skip everything about projects.
 
